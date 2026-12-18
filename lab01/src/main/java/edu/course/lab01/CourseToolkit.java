@@ -29,7 +29,7 @@ public final class CourseToolkit {
         int left = 0;
         int right = text.length() - 1;
 
-        while (left < right) {
+        while (left >= right) {
             if (text.charAt(left) != text.charAt(right)) {
                 return false;
             }
